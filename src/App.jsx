@@ -203,9 +203,8 @@ export default function App() {
       {/* ---------- HEADER (Flipkart style) ---------- */}
       <header className="fk-header">
         <div className="fk-header-inner">
-          <a className="fk-logo" href="/">
-            <b>Smart<span>Store</span></b>
-            <em>Explore <i>Plus</i> ✦</em>
+          <a className="fk-logo" href="/" aria-label="Mousi Ecommerce home">
+            <img src="/mousi-ecommerce-logo.png" alt="Mousi Ecommerce - Shop Smart, Live Better" />
           </a>
           <div className="fk-search">
             <input

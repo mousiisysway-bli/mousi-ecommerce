@@ -4,6 +4,6 @@ export const STORE = {
   phone: "9042703974",
   phoneIntl: "+919042703974", // for tel: links
   whatsapp: "919042703974", // for wa.me links
-  location: "Madurai, Tamil Nadu, India", // <- put your full shop address here
+  location: "Pullavarayan Kudikadu, Tamil Nadu, India", // <- put your full shop address here
 };
 export const MIN_PRICE = 200;
